@@ -1,0 +1,11 @@
+# How often the map redraws, in ticks (20 = once per second). Lower = smoother but more network traffic.
+update-ticks: 20
+# How many blocks each map pixel covers. 2 = the map shows about 38x37 pixels = ~76 blocks across.
+blocks-per-pixel: 2
+# Where the map sits horizontally: GUI pixels to the RIGHT of screen centre where its left edge starts.
+# Bigger = closer to the right edge. If it's cut off for players with a small window or big GUI scale, lower it.
+shift-from-center: 165
+# Advance of one 1px glyph in the pack font. Vanilla gives 2. If you see thin gaps in the map, change to 1 or 3.
+pixel-advance: 2
+show-player-heads: true
+show-self-marker: true

@@ -1,0 +1,11 @@
+name: MiniMapHud
+version: 1.0.0
+main: dev.minimap.MiniMapPlugin
+api-version: "1.21"
+description: Top-right minimap HUD with nearby player heads (needs the server resource pack).
+commands:
+  minimap:
+    description: Toggle your minimap
+permissions:
+  minimap.use:
+    default: true
